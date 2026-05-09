@@ -1,0 +1,32 @@
+/** Mirrors `ActivityType` in Prisma — keep in sync with schema. */
+
+export type ActivityTypeKey =
+  | "TASK_CREATED"
+  | "TASK_UPDATED"
+  | "TASK_MOVED"
+  | "TASK_DELETED"
+  | "COMMENT_ADDED"
+  | "PROJECT_CREATED"
+  | "PROJECT_UPDATED"
+  | "PROJECT_DELETED"
+  | "WORKSPACE_MEMBER_ADDED"
+  | "TAG_CREATED"
+  | "GROUP_CREATED"
+  | "GROUP_UPDATED"
+  | "GROUP_DELETED";
+
+export const ACTIVITY_TYPE_KEYS: readonly ActivityTypeKey[] = [
+  "TASK_CREATED",
+  "TASK_UPDATED",
+  "TASK_MOVED",
+  "TASK_DELETED",
+  "COMMENT_ADDED",
+  "PROJECT_CREATED",
+  "PROJECT_UPDATED",
+  "PROJECT_DELETED",
+  "WORKSPACE_MEMBER_ADDED",
+  "TAG_CREATED",
+  "GROUP_CREATED",
+  "GROUP_UPDATED",
+  "GROUP_DELETED",
+];
